@@ -1,3 +1,5 @@
+> 🇨🇳 [👉 点击查看中文版 README](./README_zh.md)
+
 # nanowhale 🐳
 
 A ~110M parameter language model trained from scratch using the **DeepSeek-V4 architecture**. This repo contains all the code, configs, and tokenizer used to pretrain and fine-tune the model.
